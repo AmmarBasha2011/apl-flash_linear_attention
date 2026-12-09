@@ -1,20 +1,20 @@
 {
-  "name": "flash_linear_attention",
-  "package": "flash-linear-attention",
-  "version": "1.0.0",
-  "title": "مكتبة flash_linear_attention — مكتبة fla للغة APL للغة APL",
-  "description": "مكتبة fla للغة APL. كلمات عربية للغة APL تلف حزمة fla.",
-  "entry": "flash_linear_attention_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flash-linear-attention"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flash_linear_attention"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flash_linear_attention"
+ "name": "flash_linear_attention",
+ "package": "flash-linear-attention",
+ "version": "1.0.0",
+ "title": "مكتبة flash_linear_attention للغة APL",
+ "description": "مكتبة fla للغة APL. كلمات عربية للغة APL تلف حزمة fla.",
+ "entry": "flash_linear_attention_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flash-linear-attention"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flash_linear_attention"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flash_linear_attention"
 }
